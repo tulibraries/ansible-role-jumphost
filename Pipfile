@@ -10,7 +10,7 @@ pytest = "*"
 pytest-testinfra = "*"
 
 [packages]
-ansible = "==12.2.0"
+ansible = ">=15.0.0,<16"
 cryptography = "*"
 jinja2 = "*"
 molecule = "*"
@@ -18,4 +18,4 @@ molecule-plugins = {extras = ["docker"], version = "*"}
 requests = "*"
 
 [requires]
-python_version = "3.12"
+python_version = "3.14"

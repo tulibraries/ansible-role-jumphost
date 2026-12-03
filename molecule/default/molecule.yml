@@ -6,10 +6,10 @@ driver:
 platforms:
   - name: instance
     image: geerlingguy/docker-rockylinux9-ansible:latest
-    cgroupns: host
+    cgroupns_mode: "host"
   - name: otherhost
     image: geerlingguy/docker-rockylinux9-ansible:latest
-    cgroupns: host
+    cgroupns_mode: "host"
 provisioner:
   name: ansible
   log: true
